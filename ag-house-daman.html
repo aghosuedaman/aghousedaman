@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AG House Daman | Cozy Homestay in Nani Daman</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="AG House, a cozy family-run homestay in Nani Daman, near beaches and attractions. Peaceful 2BHK stay with kitchen, parking and homely comfort." />
+
+  <style>
+    /* ---- Base reset ---- */
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: #222222;
+      background-color: #f8f4ec;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    html { scroll-behavior: smooth; }
+
+    /* ---- Layout helpers ---- */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    section {
+      padding: 3.5rem 0;
+    }
+    h1, h2, h3, h4 {
+      margin: 0 0 1rem;
+      line-height: 1.2;
+    }
+    h2 {
+      font-size: clamp(1.6rem, 2vw, 2rem);
+    }
+    p {
+      margin: 0 0 0.85rem;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: #e5f3f1;
+      color: #065f5b;
+      font-size: 0.8rem;
+      margin: 0.125rem 0.25rem 0.125rem 0;
+      white-space: nowrap;
+    }
+
+    /* ---- Colors ---- */
+    :root {
+      --color-bg: #f8f4ec;          /* sand */
+      --color-surface: #ffffff;
+      --color-accent: #0d726c;      /* teal */
+      --color-accent-soft: #e1f1ef;
+      --color-accent-strong: #0a4f4b;
+      --color-text: #222222;
+      --color-muted: #5c5c5c;
+      --color-border: #e0ded8;
+      --shadow-soft: 0 10px 30px rgba(15, 46, 46, 0.08);
+    }
+
+    /* ---- Header / Nav ---- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 244, 236, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.06em;
+    }
+    .brand span.logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0d726c, #f28b3c);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.9rem;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    nav ul {
+      display: flex;
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.95rem;
+    }
+    nav a {
+      font-weight: 500;
+      color: var(--color-muted);
+    }
+    nav a:hover {
+      color: var(--color-accent);
+      text-decoration: none;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    /* ---- Buttons ---- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease,
+                  border-color 0.18s ease, transform 0.18s ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--color-accent);
+      color: #ffffff;
+      box-shadow: var(--shadow-soft);
+    }
+    .btn-primary:hover {
+      background: var(--color-accent-strong);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+    .btn-outline:hover {
+      background: var(--color-accent-soft);
+    }
+    .btn-small {
+      padding: 0.4rem 0.9rem;
+      font-size: 0.8rem;
+    }
+
+    /* ---- Hero ---- */
+    .hero {
+      padding-top: 3.2rem;
+      padding-bottom: 3.5rem;
+      background: radial-gradient(circle at top left, #fcead3 0, #f8f4ec 48%, #e6f0ef 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--color-muted);
+      margin-bottom: 0.6rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 3.1vw, 2.6rem);
+      margin-bottom: 0.75rem;
+    }
+    .hero-subtitle {
+      color: var(--color-muted);
+      max-width: 32rem;
+      margin-bottom: 1.2rem;
+    }
+    .hero-quick {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.4rem;
+    }
+    .hero-meta {
+      font-size: 0.85rem;
+      color: var(--color-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+    .hero-card {
+      background: rgba(255,255,255,0.92);
+      border-radius: 1.25rem;
+      padding: 1rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(255,255,255,0.7);
+    }
+    .hero-card img {
+      border-radius: 0.9rem;
+      margin-bottom: 0.75rem;
+      object-fit: cover;
+      width: 100%;
+      max-height: 260px;
+    }
+    .hero-card p {
+      font-size: 0.85rem;
+      color: var(--color-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    /* ---- About / Rooms / Generic ---- */
+    .two-column {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+    .muted {
+      color: var(--color-muted);
+      font-size: 0.95rem;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .card {
+      background: var(--color-surface);
+      border-radius: 1rem;
+      padding: 1.25rem 1.3rem;
+      border: 1px solid var(--color-border);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+    }
+    .card h3 {
+      margin-bottom: 0.4rem;
+      font-size: 1.05rem;
+    }
+    .card small {
+      color: var(--color-muted);
+      font-size: 0.85rem;
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.4rem;
+    }
+    .tag {
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: #f4ece1;
+      font-size: 0.75rem;
+      color: #654321;
+    }
+
+    /* ---- Gallery ---- */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.75rem;
+      margin-top: 1.25rem;
+    }
+    .gallery-grid figure {
+      margin: 0;
+      border-radius: 0.9rem;
+      overflow: hidden;
+      background: #f3eee5;
+      border: 1px solid #e5ddd0;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+    .gallery-grid figcaption {
+      padding: 0.4rem 0.7rem 0.7rem;
+      font-size: 0.8rem;
+      color: var(--color-muted);
+    }
+
+    /* ---- Map / Location ---- */
+    .map-wrapper {
+      margin-top: 1.25rem;
+      border-radius: 1rem;
+      overflow: hidden;
+      border: 1px solid var(--color-border);
+      box-shadow: 0 12px 26px rgba(0,0,0,0.06);
+    }
+    .map-embed {
+      position: relative;
+      padding-bottom: 60%;
+      height: 0;
+    }
+    .map-embed iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* ---- Attractions ---- */
+    .attraction-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+    .attraction {
+      background: var(--color-surface);
+      border-radius: 0.9rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--color-border);
+    }
+    .attraction h3 {
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+    .attraction span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    /* ---- Reviews ---- */
+    .review-header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .review-score {
+      background: var(--color-surface);
+      border-radius: 0.9rem;
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--color-border);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-width: 130px;
+    }
+    .review-score strong {
+      font-size: 1.6rem;
+      color: #e0a000;
+    }
+    .stars {
+      color: #e0a000;
+      font-size: 0.9rem;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+    .review-card {
+      background: var(--color-surface);
+      border-radius: 0.9rem;
+      padding: 1rem 1.1rem;
+      border: 1px solid var(--color-border);
+      font-size: 0.9rem;
+    }
+    .review-name {
+      font-weight: 600;
+      margin-bottom: 0.1rem;
+    }
+    .review-meta {
+      font-size: 0.8rem;
+      color: var(--color-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    /* ---- FAQ / Contact ---- */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+    .faq-item h3 {
+      font-size: 0.98rem;
+      margin-bottom: 0.25rem;
+    }
+    .contact-details {
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+    .contact-details p {
+      margin-bottom: 0.3rem;
+    }
+    .contact-details strong {
+      font-weight: 600;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: flex-start;
+    }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem 0.9rem;
+      margin-top: 0.5rem;
+    }
+    form .full {
+      grid-column: 1 / -1;
+    }
+    label {
+      font-size: 0.85rem;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+    input, textarea {
+      width: 100%;
+      border-radius: 0.6rem;
+      border: 1px solid var(--color-border);
+      padding: 0.55rem 0.6rem;
+      font: inherit;
+      resize: vertical;
+    }
+    textarea { min-height: 90px; }
+
+    /* ---- Footer ---- */
+    footer {
+      border-top: 1px solid var(--color-border);
+      padding: 1.5rem 0 2rem;
+      font-size: 0.85rem;
+      color: var(--color-muted);
+    }
+    footer .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* ---- Mobile tweaks ---- */
+    .mobile-nav-toggle {
+      display: none;
+      border: none;
+      background: transparent;
+      padding: 0.25rem;
+      cursor: pointer;
+    }
+    .mobile-nav-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: #333;
+      margin: 4px 0;
+      border-radius: 999px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding-top: 1.5rem;
+      }
+      .hero-grid,
+      .two-column,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      header {
+        position: sticky;
+      }
+      nav ul {
+        position: absolute;
+        inset-inline: 0;
+        top: 56px;
+        background: rgba(248,244,236,0.98);
+        padding: 0.75rem 1.25rem 1rem;
+        flex-direction: column;
+        gap: 0.75rem;
+        border-bottom: 1px solid var(--color-border);
+        display: none;
+      }
+      nav ul.open {
+        display: flex;
+      }
+      .nav-cta {
+        display: none;
+      }
+      .mobile-nav-toggle {
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      section {
+        padding: 3rem 0;
+      }
+      form {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#top" class="brand">
+      <span class="logo-mark">AG</span>
+      <span>AG HOUSE · DAMAN</span>
+    </a>
+
+    <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav>
+      <ul id="nav-links">
+        ><a href="#about">About</a></li>
+        ><a href="#rooms">Rooms</a></li>
+        ><a href="#gallery">Photos</a></li>
+        ><a href="#location">Location</a></li>
+        ><a href="#attractions">Nearby</a></li>
+        ><a href="#reviews">Reviews</a></li>
+        ><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-small btn-outline" href="tel:+919376094816">Call</a>
+      <a class="btn btn-small btn-primary"
+         href="https://wa.me/919376094816?text=Hi%20AG%20House%20Daman%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay."
+         target="_blank" rel="noopener noreferrer">
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">Homestay · Nani Daman</div>
+        <h1>AG House, Daman – your cozy coastal home away from home.</h1>
+        <p class="hero-subtitle">
+          A peaceful, family-run 2BHK homestay in Khariwad, Nani Daman – ideal for families, friends
+          and couples looking for a relaxed stay with homely comfort and easy access to Daman’s beaches
+          and attractions.
+        </p>
+
+        <div class="hero-quick">
+          <a class="btn btn-primary" href="tel:+919376094816">Call to book</a>
+          <a class="btn btn-outline"
+             href="https://wa.me/919376094816?text=Hi%20AG%20House%20Daman%2C%20I%27d%20like%20to%20check%20availability%20and%20rates."
+             target="_blank" rel="noopener noreferrer">
+            WhatsApp enquiry
+          </a>
+          <a class="btn btn-outline"
+             href="https://www.airbnb.co.in/rooms/715309266337758314?guests=1&adults=1&s=67&unique_share_id=994043d4-b2bd-46d1-8b52-0f79ef303f44"
+             target="_blank" rel="noopener noreferrer">
+            View listing on Airbnb
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>✔ Entire 2BHK flat · up to 6 guests</span>
+          <span>✔ Kitchen, parking, Wi‑Fi, AC rooms</span>
+          <span>✔ Quiet residential lane in Nani Daman</span>
+        </div>
+
+        <div style="margin-top: 0.9rem;">
+          <span class="pill">Family-friendly</span>
+          <span class="pill">Homely food options</span>
+          <span class="pill">Short drive to beaches</span>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Highlight photo of AG House interior">
+        <!-- Replace src with your actual file path -->
+        <img src="assets/living-room.jpg" alt="Bright living area with sofas and bed at AG House, Daman" />
+        <p><strong>Google rating:</strong> 4.2 / 5 · 40+ guest reviews</p>
+        <p>Guests love AG House for its spotless rooms, peaceful location, and helpful caretaker – many
+           describe it as a “second home” in Daman.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container two-column">
+      <div>
+        <h2>About your stay at AG House</h2>
+        <p>
+          AG House is a well-maintained 2BHK apartment-style homestay located in a calm lane of
+          Khariwad, Nani Daman. With bright rooms, large windows and practical furniture, it’s
+          designed for families and groups who want the comfort of a home along with the convenience
+          of a hotel.
+        </p>
+        <p>
+          The homestay is managed by a friendly owner–caretaker team who are known for warm
+          hospitality and helpful local tips. Many guests also arrange homely tiffin meals delivered
+          to the flat, making long weekends and extended stays extremely comfortable.
+        </p>
+        <p class="muted">
+          Whether you are visiting for a quiet family holiday, a friends’ trip, or a short
+          business stay, AG House gives you a peaceful base close to Daman’s beaches, forts and food
+          joints.
+        </p>
+
+        <div style="margin-top: 1rem;">
+          <h3 style="font-size: 1rem; margin-bottom: 0.4rem;">Why guests like AG House</h3>
+          <ul class="muted" style="padding-left: 1.2rem; margin: 0;">
+            >Clean, spacious 2BHK with AC bedrooms and attached bathrooms.</l/li>
+            >Kitchen with gas stove and utensils for basic cooking.</l/li>
+            >Helpful caretaker and responsive owner.</l/li>
+            >Residential neighbourhood with shops and eateries nearby.</l/li>
+            >Good value compared to multiple hotel rooms for a group.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3>Quick facts</h3>
+          <p class="muted"><strong>Location</strong><br>
+            Survey no.605/2A, near Emmanuel complex,<br />
+            Khariwad, Nani Daman, Daman,<br />
+            Dadra and Nagar Haveli and Daman and Diu 396210
+          </p>
+          <p class="muted"><strong>Ideal for</strong><br>
+            Families, couples, friends’ groups, corporate offsites.</p>
+          <p class="muted"><strong>Occupancy</strong><br>
+            Up to 6 guests comfortably in the 2BHK.</p>
+          <p class="muted"><strong>Parking</strong><br>
+            On-site / nearby parking available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS & AMENITIES -->
+  <section id="rooms">
+    <div class="container">
+      <h2>Rooms & amenities</h2>
+      <p class="muted">
+        The flat has two bedrooms, a living area with extra bedding, a dining space and a functional
+        kitchen – perfect for a relaxed “home away from home” experience.
+      </p>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Cozy AC bedroom</h3>
+          <small>For couples or small families</small>
+          <p class="muted">
+            Bright bedroom with comfortable double bed, AC, side table and storage space. Ideal for
+            couples or parents with a small child.
+          </p>
+          <div class="tag-row">
+            <span class="tag">AC room</span>
+            <span class="tag">Attached bathroom</span>
+            <span class="tag">Wardrobe</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Family bedroom & living area</h3>
+          <small>Extra beds for groups</small>
+          <p class="muted">
+            Second bedroom plus living room with sofa-cum-seating and additional beds, allowing
+            comfortable sleeping arrangements for families and groups.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Extra bedding</span>
+            <span class="tag">TV & seating</span>
+            <span class="tag">Bright windows</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Kitchen & dining</h3>
+          <small>Cook or order-in as you like</small>
+          <p class="muted">
+            Equipped kitchen with gas stove, basic utensils and fridge, along with a glass-top
+            dining table – perfect for morning tea, quick meals and late-night snacks.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Kitchen access</span>
+            <span class="tag">Fridge</span>
+            <span class="tag">Dining table</span>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top: 1.5rem;">
+        <h3 style="font-size: 1rem; margin-bottom: 0.4rem;">At a glance</h3>
+        <div class="tag-row">
+          <span class="pill">2 bedrooms</span>
+          <span class="pill">2 bathrooms</span>
+          <span class="pill">Free Wi‑Fi</span>
+          <span class="pill">Television</span>
+          <span class="pill">Kitchen with stove</span>
+          <span class="pill">On-site caretaker</span>
+          <span class="pill">Lift access (if applicable)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <h2>Photos of AG House</h2>
+      <p class="muted">
+        A quick tour of the interiors – from bedrooms and living space to the dining area and kitchen.
+        Replace these image paths with your actual photos.
+      </p>
+
+      <div class="gallery-grid">
+        <figure>
+          <img src="assets/bed-with-treadmill.jpg" alt="Bedroom at AG House with single bed and treadmill near window" />
+          <figcaption>Cozy corner with bed and treadmill for a relaxed morning walk.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/living-room.jpg" alt="Living room with sofas, glass table and bed in the background at AG House" />
+          <figcaption>Spacious living area with seating and extra bedding for groups.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/bright-bedroom.jpg" alt="Bright bedroom with attached bathroom and large windows at AG House" />
+          <figcaption>Bright bedroom with attached bathroom and natural light.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/ac-bedroom-orange-curtains.jpg" alt="AC bedroom with double bed and orange curtains at AG House" />
+          <figcaption>AC bedroom with comfortable double bed and blackout curtains.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/dining-table.jpg" alt="Glass-top dining table with four chairs at AG House" />
+          <figcaption>Glass-top dining table for family meals and conversations.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/kitchen.jpg" alt="Modular kitchen with gas stove and counter at AG House in Daman" />
+          <figcaption>Functional kitchen with gas stove and storage for longer stays.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/double-bed-room.jpg" alt="Double bed with colourful bedsheet at AG House Daman" />
+          <figcaption>Comfortable double bed with fresh linen for a good night’s sleep.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/ag-house-signboard.jpg" alt="AG House signboard showing location in Khariwad, Nani Daman" />
+          <figcaption>AG House signboard – easy to spot when you arrive in Khariwad.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION / MAP -->
+  <section id="location">
+    <div class="container two-column">
+      <div>
+        <h2>Where we are in Daman</h2>
+        <p class="muted">
+          AG House is located near Emmanuel complex in Khariwad, Nani Daman – a calm residential
+          pocket that keeps you away from the main-road noise yet within a short drive of Daman’s
+          beaches, forts and markets.
+        </p>
+        <p class="muted">
+          It’s convenient for guests coming from both Gujarat and Mumbai. You can reach Daman via
+          Vapi railway station or by road on the Mumbai–Surat highway and then continue a short
+          distance towards Nani Daman.
+        </p>
+
+        <h3 style="font-size: 1rem; margin-top: 1.2rem;">Full address</h3>
+        <p class="muted">
+          Survey no.605/2A, near Emmanuel complex,<br />
+          Khariwad, Nani Daman, Daman,<br />
+          Dadra and Nagar Haveli and Daman and Diu 396210
+        </p>
+
+        <ul class="muted" style="padding-left:1.2rem; margin-top:0.4rem;">
+          >Approx. 15–20 minutes drive from Vapi railway station (traffic dependent).</l/li>
+          >Short drive to popular beaches and sightseeing points in Nani Daman and Moti Daman.</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="map-wrapper">
+          <div class="map-embed">
+            <!-- Google Maps embed you provided -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3739.138987084989!2d72.84459987528162!3d20.41836090846342!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be0db3f951ff6b3%3A0xe046705f1846e863!2sAG%20house%20Daman!5e0!3m2!1sen!2sin!4v1775563795924!5m2!1sen!2sin"
+                    style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEARBY ATTRACTIONS -->
+  <section id="attractions">
+    <div class="container">
+      <h2>Nearby attractions & things to do</h2>
+      <p class="muted">
+        Use AG House as your base to explore Daman’s beaches, forts and lake gardens. Here are a few
+        guest favourites.
+      </p>
+
+      <div class="attraction-list">
+        <article class="attraction">
+          <h3>Devka Beach</h3>
+          <span>Approx. 10–15 min drive</span>
+          <p class="muted">
+            Popular beachfront for evening walks, local snacks and family time. Great place to enjoy
+            the sea breeze and sunset.
+          </p>
+        </article>
+        <article class="attraction">
+          <h3>Jampore Beach</h3>
+          <span>Approx. 20–25 min drive</span>
+          <p class="muted">
+            A calmer stretch of beach known for its long shoreline, camel/horse rides and relaxed
+            beach shacks.
+          </p>
+        </article>
+        <article class="attraction">
+          <h3>Nani Daman Fort & Jetty</h3>
+          <span>Short drive from AG House</span>
+          <p class="muted">
+            Walk across the bridge to the jetty, explore the fort area and enjoy views of the creek
+            and colourful boats.
+          </p>
+        </article>
+        <article class="attraction">
+          <h3>Mirasol Lake Garden</h3>
+          <span>Approx. 20–25 min drive</span>
+          <p class="muted">
+            Lakeside garden with boating and children’s play areas – good for families and relaxed
+            evening outings.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="container">
+      <h2>What our guests say</h2>
+      <div class="review-header">
+        <div class="review-score">
+          <strong>4.2</strong>
+          <div class="stars">★★★★★</div>
+          <small class="muted">Average rating · 40+ Google reviews</small>
+        </div>
+        <p class="muted">
+          Guests consistently mention the cleanliness, peaceful location, friendly caretaker and
+          homely food options at AG House. Here are a few words directly from them.
+        </p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-name">Dr Ronak Vadiwala</div>
+          <div class="review-meta">5/5 · Holiday with friends</div>
+          <p>
+            “I had an amazing stay at A G House, Daman! The place is spotless, comfortable, and
+            perfectly maintained. The ambiance is peaceful, and the hospitality is truly top-notch.
+            It felt just like home with all the comforts one could ask for.”
+          </p>
+        </article>
+
+        <article class="review-card">
+          <div class="review-name">Somraj Shinde</div>
+          <div class="review-meta">5/5 · Family weekend</div>
+          <p>
+            “Clean and comfortable stay. Good location. Owner was very helpful. Great for a family
+            weekend.”
+          </p>
+        </article>
+
+        <article class="review-card">
+          <div class="review-name">Nidhi Tyagi</div>
+          <div class="review-meta">5/5 · Holiday with family</div>
+          <p>
+            “Nice and cosy place to stay with family. Both the owner and caretaker were very helpful
+            and welcoming. The tiffin service made the stay feel like we were at home only. Most of
+            the things were available.”
+          </p>
+        </article>
+
+        <article class="review-card">
+          <div class="review-name">Abhishek Saini</div>
+          <div class="review-meta">5/5 · Group stay</div>
+          <p>
+            “Well maintained 2BHK flat for stay with family or friends. Can easily accommodate 6
+            people. Caretaker is very welcoming and friendly.”
+          </p>
+        </article>
+
+        <article class="review-card">
+          <div class="review-name">Ankit Dhaka</div>
+          <div class="review-meta">5/5 · Friends trip</div>
+          <p>
+            “Great homestay for visiting Daman. Ms Pinky delivers tasty homemade food to this
+            property. Highly recommended. Rooms, service and location all 5/5.”
+          </p>
+        </article>
+      </div>
+
+      <div style="margin-top:1.2rem;">
+        <a class="btn btn-outline"
+           href="https://www.google.com/travel/search?q=ag%20house%20daman&g2lb=4965990%2C72471280%2C72560029%2C72573224%2C72647020%2C72686036%2C72803964%2C72882230%2C72887412%2C72958624%2C73059275%2C73064764%2C121529349&hl=en-IN&gl=in&cs=1&ssta=1&ts=CAEaRwopEicyJTB4M2JlMGRiM2Y5NTFmZjZiMzoweGUwNDY3MDVmMTg0NmU4NjMSGhIUCgcI6g8QBBgLEgcI6g8QBBgMGAEyAhAA&qs=CAEyFENnc0k0OUNid3ZHTG5LUGdBUkFCOAJCCQlj6EYYX3BG4EIJCWPoRhhfcEbg&ap=ugEHcmV2aWV3cw&ictx=111&ved=0CAAQ5JsGahcKEwjQ56Lg4tuTAxUAAAAAHQAAAAAQBA"
+           target="_blank" rel="noopener noreferrer">
+          View more reviews on Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ / POLICIES -->
+  <section id="faq">
+    <div class="container">
+      <h2>Rates, house rules & FAQs</h2>
+      <p class="muted">
+        Rates may vary by season, group size and weekends/holidays. Please call or WhatsApp for the
+        best current rate and any special requirements.
+      </p>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Check-in & check-out</h3>
+          <p class="muted">
+            Standard check-in is in the afternoon and check-out in the morning. Early check-in or
+            late check-out may be possible depending on availability – just ask while booking.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>Meals & kitchen use</h3>
+          <p class="muted">
+            Guests can use the kitchen for basic cooking. Many guests also opt for homely tiffin
+            service delivered to the flat. Details can be shared on call/WhatsApp.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>Guests & noise</h3>
+          <p class="muted">
+            As AG House is in a residential building, we request guests to keep noise levels low,
+            especially late at night. Only registered guests are allowed to stay overnight.
+          </p>
+        </div>
+        <div class="faq-item">
+          <h3>ID proof & safety</h3>
+          <p class="muted">
+            Valid government photo ID is required for all adult guests at the time of check-in.
+            Basic safety and cleanliness standards are maintained for a worry-free stay.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact & booking</h2>
+        <p class="muted">
+          Reach out on call or WhatsApp for availability, exact rates and any special requests.
+          Direct bookings help us offer you the best possible value.
+        </p>
+
+        <div class="contact-details">
+          <p><strong>Phone:</strong> <a href="tel:+919376094816">+91&nbsp;93760&nbsp;94816</a></p>
+          <p><strong>WhatsApp:</strong>
+            <a href="https://wa.me/919376094816?text=Hi%20AG%20House%20Daman%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay."
+               target="_blank" rel="noopener noreferrer">
+              Chat on WhatsApp
+            </a>
+          </p>
+          <p><strong>Address:</strong><br>
+            Survey no.605/2A, near Emmanuel complex,<br />
+            Khariwad, Nani Daman, Daman,<br />
+            Dadra and Nagar Haveli and Daman and Diu 396210
+          </p>
+          <p><strong>Airbnb listing:</strong><br>
+            <a href="https://www.airbnb.co.in/rooms/715309266337758314?guests=1&adults=1&s=67&unique_share_id=994043d4-b2bd-46d1-8b52-0f79ef303f44"
+               target="_blank" rel="noopener noreferrer">
+              View &amp; book via Airbnb
+            </a>
+          </p>
+        </div>
+      </div>
+
+        </section>
+
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div>© <span id="year"></span> AG House, Nani Daman. All rights reserved.</div>
+    <div>
+      <a href="#hero">Back to top</a> ·
+      <a href="https://wa.me/919376094816?text=Hi%20AG%20House%20Daman%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay."
+         target="_blank" rel="noopener noreferrer">
+        WhatsApp booking
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  const toggle = document.querySelector('.mobile-nav-toggle');
+  const navLinks = document.getElementById('nav-links');
+
+  if (toggle && navLinks) {
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+  }
+
+  // Set current year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // WhatsApp enquiry from form
+    }
+</script>
+
+</body>
+</html>
